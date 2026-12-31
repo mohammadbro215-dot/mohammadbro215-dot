@@ -15,7 +15,7 @@
 - 🔭 I’m currently working on building modern web applications.
 - 🌱 I’m currently learning **Advanced Backend Architecture, Cloud & DevOps**.
 - 💬 Ask me about **JavaScript, React, API integration, and Web Performance**.
-- 📫 How to reach me: **mohammadshaike@email.com** (আপনার ইমেইল দিন)
+- 📫 How to reach me: **mohammadbro215@email.com**
 - ⚡ Fun fact: I love solving bugs, drinking tea, and exploring new dev tools!
 
 ---
